@@ -5,3 +5,5 @@
 Un gasto ==> tiene una fecha, un lugar donde se hizo y el monto.
 
 Debe haber una billetera ==> donde se carga el sueldo fijo y además se pueden cargar adicionales únicos. Esta billetera también tiene un historial donde se ven cada acreditacion.
+
+Las acreditaciones se deben guardar también en un historial => una acreditacion tiene una fecha y un monto.
